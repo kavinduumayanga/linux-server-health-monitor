@@ -18,24 +18,9 @@ The project automatically detects stopped Nginx and MySQL services, attempts to 
 
 ## System Architecture
 
-```mermaid
-flowchart TD
-    A[Linux Server - server01] --> B[Cron Scheduler]
-    B -->|Every minute| C[health-check.sh]
-
-    C --> D[System Resource Monitoring]
-    D --> E[Network Connectivity Check]
-    E --> F[Service Monitoring]
-
-    F --> G{Service Running?}
-    G -->|Yes| H[Continue]
-    G -->|No| I[Restart Service]
-    I --> J[Verify Recovery]
-    J --> H
-
-    H --> K[Website Health Check]
-    K --> L[Monitoring Logs]
-```
+<p align="center">
+  <img src="docs/architecture.svg" alt="Linux server health monitoring architecture" width="850" style="width: 100%; max-width: 850px;">
+</p>
 
 ## Features
 
