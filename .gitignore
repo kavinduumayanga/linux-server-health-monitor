@@ -1,0 +1,14 @@
+# Vagrant files
+.vagrant/
+
+# Log files
+*.log
+
+# macOS files
+.DS_Store
+
+# Environment files
+.env
+
+# Temporary files
+*.tmp
