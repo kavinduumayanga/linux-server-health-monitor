@@ -295,21 +295,6 @@ Cron-based service failure detection and recovery without manual script executio
 - Version Control
 - Technical Documentation
 
-## Limitations and Future Improvements
-
-This project is designed for learning and demonstration purposes.
-
-Potential future improvements include:
-
-- Resource utilization thresholds
-- Email or Telegram notifications
-- Automated log rotation
-- Service restart limits
-- Overlapping execution prevention
-- Database-level health checks
-- Multi-server monitoring
-- HTML monitoring dashboard
-
 ## License
 
 This project is licensed under the MIT License.
