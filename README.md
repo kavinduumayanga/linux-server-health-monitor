@@ -35,30 +35,37 @@ The project automatically detects stopped Nginx and MySQL services, attempts to 
 
 ## Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Bash | Monitoring and automation |
-| CentOS Stream 9 | Linux server environment |
-| Vagrant | Virtual machine management |
-| VMware Fusion | Virtualization |
-| Nginx | Web server |
-| MySQL | Database server |
-| Systemd | Service management |
-| Sysstat | CPU monitoring |
-| Cron | Automated scheduling |
-| Curl | Website health checks |
-| Git and GitHub | Version control |
+**Virtual machine**
+
+![CentOS Stream 9 · Linux server environment](https://img.shields.io/badge/CentOS%20Stream%209-Linux%20server%20environment-475569?style=flat&labelColor=334155&logo=centos&logoColor=white)
+![Vagrant · VM management](https://img.shields.io/badge/Vagrant-VM%20management-475569?style=flat&labelColor=334155&logo=vagrant&logoColor=white)
+![VMware Fusion · Virtualization](https://img.shields.io/badge/VMware%20Fusion-Virtualization-475569?style=flat&labelColor=334155&logo=vmware&logoColor=white)
+
+**Services**
+
+![Nginx · Web server](https://img.shields.io/badge/Nginx-Web%20server-475569?style=flat&labelColor=334155&logo=nginx&logoColor=white)
+![MySQL · Database server](https://img.shields.io/badge/MySQL-Database%20server-475569?style=flat&labelColor=334155&logo=mysql&logoColor=white)
+![systemd · Service management](https://img.shields.io/badge/systemd-Service%20management-475569?style=flat&labelColor=334155)
+
+**Monitoring and automation**
+
+![Bash · Monitoring and automation](https://img.shields.io/badge/Bash-Monitoring%20and%20automation-475569?style=flat&labelColor=334155&logo=gnubash&logoColor=white)
+![Sysstat · CPU monitoring](https://img.shields.io/badge/Sysstat-CPU%20monitoring-475569?style=flat&labelColor=334155)
+![Cron · Automated scheduling](https://img.shields.io/badge/Cron-Automated%20scheduling-475569?style=flat&labelColor=334155)
+![curl · Website health checks](https://img.shields.io/badge/curl-Website%20health%20checks-475569?style=flat&labelColor=334155&logo=curl&logoColor=white)
+
+**Version control**
+
+![Git · Version control](https://img.shields.io/badge/Git-Version%20control-475569?style=flat&labelColor=334155&logo=git&logoColor=white)
+![GitHub · Repository hosting](https://img.shields.io/badge/GitHub-Repository%20hosting-475569?style=flat&labelColor=334155&logo=github&logoColor=white)
 
 ## Virtual Machine Configuration
 
-| Component | Configuration |
-|---|---|
-| Hostname | server01 |
-| Operating System | CentOS Stream 9 |
-| Architecture | ARM64 |
-| CPU | 2 vCPU |
-| Memory | 2 GB |
-| Provider | VMware Desktop |
+| Guest | Configuration | Resources and provider | Configuration |
+| --- | --- | --- | --- |
+| Hostname | `server01` | CPU | 2 vCPU |
+| Operating system | CentOS Stream 9 | RAM | 2 GB |
+| Architecture | ARM64 | Virtualization provider | VMware Desktop |
 
 ## Project Structure
 
