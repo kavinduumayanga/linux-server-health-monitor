@@ -19,7 +19,7 @@ The project automatically detects stopped Nginx and MySQL services, attempts to 
 ## System Architecture
 
 <p align="center">
-  <img src="docs/architecture.svg" alt="Linux server health monitoring architecture" width="300" style="width: 100%; max-width: 300px;">
+  <img src="docs/architecture.png" alt="Linux server health monitoring architecture">
 </p>
 
 ## Features
